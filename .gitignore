@@ -42,3 +42,6 @@ next-env.d.ts
 
 # videos (served from Cloudflare R2)
 public/videos/
+
+# wrangler local state
+.wrangler/
