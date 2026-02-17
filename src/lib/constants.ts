@@ -5,7 +5,7 @@ export const SITE = {
   title: "Austin Profenius | Developer Portfolio",
   description:
     "Full-stack software developer specializing in web applications, mobile experiences, and data-driven solutions. B.S. Computer Science from UNC Charlotte.",
-  url: "https://austinprofenius.dev",
+  url: "https://austinprofenius.com",
   github: "https://github.com/AustinProfenius",
   linkedin: "https://www.linkedin.com/in/austin-profenius",
   email: "austin.j.profenius@gmail.com",
