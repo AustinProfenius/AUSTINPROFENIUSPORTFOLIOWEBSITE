@@ -3,9 +3,9 @@ import type { ArchiveEntry } from "@/types/project";
 const _archiveEntries: ArchiveEntry[] = [
   {
     year: 2025,
-    name: "Snap & Track Vision Pipeline",
+    name: "Bite Built AI",
     context: "Profenius Development LLC",
-    techStack: ["Python", "Docker", "Neon PostgreSQL"],
+    techStack: ["React Native", "Expo", "Express", "PostgreSQL"],
     url: "/projects/snap-and-track",
     slug: "snap-and-track",
     sortDate: 202506,
